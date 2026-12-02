@@ -1,4 +1,4 @@
 # Projeto Aula 12
 
-## Objetivo
+## Objetivos da Aula
 Exercício prático da Aula 12.
